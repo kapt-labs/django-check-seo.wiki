@@ -2,6 +2,8 @@
 
 The main reason to the unusual organization of this module is to provide a simple & clean interface to create your own checks.
 
+![](https://user-images.githubusercontent.com/45763865/68222147-d4417300-ffea-11e9-9d53-12287c2c9dac.png)
+
 ----
 
 ### What is the meaning of all those files ?
