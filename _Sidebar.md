@@ -1,4 +1,4 @@
-### [🏠 Home](https://github.com/kapt-labs/django-check-seo/wiki/)
+#### [🏠 Home](https://github.com/kapt-labs/django-check-seo/wiki/)
 
 ### [🧙‍♂️ How does it work?](https://github.com/kapt-labs/django-check-seo/wiki/How-does-it-work%3F)
 
