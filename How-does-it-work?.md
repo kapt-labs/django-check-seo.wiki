@@ -1,3 +1,7 @@
+The checks system used in this django module is not something you usually see in Python projects.
+
+![image](https://user-images.githubusercontent.com/45763865/68307438-880a3780-00ab-11ea-9799-772338360d8e.png)
+
 # I'm lost! Why are there so many files?
 
 The main reason to the unusual organization of this module is to provide a simple & clean interface to create your own checks.
