@@ -12,5 +12,5 @@ This object is created directly after the content of the page is downloaded, and
 | `content_text` | `str` that contain all the textual content of the `content` var. Used in the html page to present the parsed content: [img](https://user-images.githubusercontent.com/45763865/68316406-b4c54b80-00b9-11ea-98ac-7440f764eed7.png). |
 | `full_url` | The full url (used to know if keywords are present in the url). |
 | `keywords` | A list populated by `check_keywords.py`, that contains the keywords of the page (found in the meta keywords tag). |
-| `problems` | list of dict: <br />`{`<br />`  "name": "name of error",`<br />`  "settings": "settings",`<br />`  "description": "description of the problem`<br />`}` |
-| `warnings` | list of dict: <br />`{`<br />`  "name": "name of error",`<br />`  "settings": "settings",`<br />`  "description": "description of the problem`<br />`}` |
+| `problems` | list of dict that will be displayed: <br />`{`<br />`  "name": "name of error",`<br />`  "settings": "settings",`<br />`  "description": "description of the problem`<br />`}` |
+| `warnings` | list of dict that will be displayed: <br />`{`<br />`  "name": "name of warning",`<br />`  "settings": "settings",`<br />`  "description": "description of the warning`<br />`}` |
