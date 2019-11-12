@@ -4,6 +4,9 @@ What do you need to do in order to add the `django-check-seo` shortcut inside yo
 
 Add the content of this file directly inside your `django_project_name/` folder (same level as `static/`, `templates/`, `settings.py`, `urls.py`...) :
 
+![image](https://user-images.githubusercontent.com/45763865/68677248-0d826180-055c-11ea-9e7a-e5da68d1818c.png)
+
+
 ----
 
 ## `cms_toolbars.py`
