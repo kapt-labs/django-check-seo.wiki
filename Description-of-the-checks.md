@@ -1,4 +1,4 @@
-# Why [`insert check name here`] is a [*`warning`*/*`problem`*] ?
+# Why `check` is a warning or a problem ?
 
 Here is a list of all checks, with a detailed description and the reason for their designation as a problem or warning:
 
