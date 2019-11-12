@@ -12,4 +12,4 @@
 
 ### [📊 What are the available data?](https://github.com/kapt-labs/django-check-seo/wiki/What-are-the-available-data%3F)
 
-### [🎯 Where are stored the keywords on the page?](https://github.com/kapt-labs/django-check-seo/wiki/Where-are-stored-the-keywords-of-the-page%3F)
+#### [🎯 Where are stored the keywords on the page?](https://github.com/kapt-labs/django-check-seo/wiki/Where-are-stored-the-keywords-of-the-page%3F)
