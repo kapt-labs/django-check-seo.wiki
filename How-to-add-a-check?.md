@@ -23,3 +23,9 @@ This is the main function of your file, the one that will do the check and that 
 ## Problems & warnings
 
 coming soon *(the code will soon change, I don't want to write something obsolete)*
+
+----
+
+So to add a new check, simply create a file inside `checks/` folder, and be sure to provide `importance()` & `run()` functions.
+
+Take a look at the [`check_h1.py`](https://github.com/kapt-labs/django-check-seo/blob/master/django-check-seo/checks/check_h1.py) files to understand how checks are managed.
