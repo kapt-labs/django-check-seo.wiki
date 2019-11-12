@@ -2,7 +2,7 @@ Every check uses the `site` var, which is in fact an instance of the `Site` obje
 
 *The `Site` object is defined inside [`views.py`](https://github.com/kapt-labs/django-check-seo/blob/a03d6599ee7bb0a1a56ba94545c33a845df2e941/django-check-seo/views.py#L53-L102).*
 
-This object is created directly after the content of the page is downloaded, and contains multiple data:
+This object is created right after downloading the content of the page and contains several data:
 
 | Var | Description |
 | --- | --- |
