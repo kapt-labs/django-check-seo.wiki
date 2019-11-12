@@ -1,11 +1,15 @@
 #### [🏠 Home](https://github.com/kapt-labs/django-check-seo/wiki/)
 
-## Content
+----
+
+#### Content
 
 ### [🤔 Description of the checks](https://github.com/kapt-labs/django-check-seo/wiki/Description-of-the-checks)
 *If you want to know the reasons why we chose the checks.*
 
-## Code
+----
+
+#### Code
 
 ### [🧙‍♂️ How does it work?](https://github.com/kapt-labs/django-check-seo/wiki/How-does-it-work%3F)
 
