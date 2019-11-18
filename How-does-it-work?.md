@@ -27,7 +27,7 @@ It lists the files inside the `/path/to/site-package/django-check-seo/checks/` f
 
 ----
 
-## Functions
+## What are the functions inside checks files?
 
 #### `importance()`
 
