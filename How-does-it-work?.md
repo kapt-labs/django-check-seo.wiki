@@ -45,7 +45,7 @@ This is the main function of your file, the one that will do the check and that 
 
 ----
 
-## Problems & warnings
+## What are the problems & warnings dict?
 
 coming soon *(the code will soon change, I don't want to write something obsolete)*
 
