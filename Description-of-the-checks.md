@@ -69,7 +69,7 @@ Meta keywords were important in this meta tag, however django-check-seo uses the
 ## `check_links.py`
 
 ### Not enough internal links
-Internal links are useful because they link your content and can give any search engine the structure of your website, so they can create a hierarchy of your pages.
+Internal links are useful because they link your content and can give any search engine the structure of your website, so they can create a hierarchy of your pages (and add them to the [sitelinks list](https://support.google.com/webmasters/answer/47334?hl=en), for example).
 
 ### Too many internal links
 Google is vague about the max number of internal links on your site. <a href="https://neilpatel.com/blog/commandments-of-internal-linking/">Neil Patel</a> advises 3 to 4 internal links in the content of your page (excluding header/footer), but he says that you can go up to 10-20 links if your content is long enough.
