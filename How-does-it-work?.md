@@ -9,16 +9,48 @@ The main reason to the unusual organization of this module is to provide a simpl
 
 ----
 
-### What is the meaning of all those files ?
+## What is the meaning of all those files ?
 
 Each file is a check (or a group of checks on the same parameter), except `launch_checks.py` & `__init__.py`.
 
-### What is the file `launch_checks.py` for ?
+----
 
-Since [a03d6599](https://github.com/kapt-labs/django-check-seo/commit/a03d6599ee7bb0a1a56ba94545c33a845df2e941), its purpose is to execute functions on submodules located in `django-check-seo.checks.*`.
+## What is the file `launch_checks.py` for ?
 
-That means you **only need to drop your file** in the `checks/` folder, and the script will import it and execute it **automatically** (so it's an example of [*automatic information processing*](https://en.wikipedia.org/wiki/Informatics#Etymology)).
+Since [a03d6599](https://github.com/kapt-labs/django-check-seo/commit/a03d6599ee7bb0a1a56ba94545c33a845df2e941), its purpose is to execute `run` & `important` functions on submodules located in `django-check-seo.checks.*` and in project folder (it looks for the `/path/to/your/project/checks/` folder (if it exists), and add its modules).
 
-### What is the file `__init__.py` for ?
+----
 
-It lists the files inside the `checks/` folder, then add the modules to the `__all__` var (it's the var that makes modules available in the `from . import *` in `launch_checks.py`)
+## What is the file `__init__.py` for ?
+
+It lists the files inside the `/path/to/site-package/django-check-seo/checks/` folder, then it adds the modules to the `__all__` var (it's the var that makes modules available in the `from . import *` in `launch_checks.py`)
+
+----
+
+## Functions
+
+#### `importance()`
+
+This is the function that tells `launch_checks` if the current check must be performed before the others, or if it doesn't matter.
+
+Its only purpose is to return an int (the recommended use is between `1` and `5`).
+
+The higher the number, the faster the function will be executed.
+
+Since `check_keywords` populates the `site.keywords` var, it need to be executed before all the functions that will use `site.keywords` var.
+
+#### `run()`
+
+This is the main function of your file, the one that will do the check and that will populate the `site.warnings` and/or `site.problems` lists.
+
+----
+
+## Problems & warnings
+
+coming soon *(the code will soon change, I don't want to write something obsolete)*
+
+----
+
+## How do I add a check?
+
+See [How to add a check?](https://github.com/kapt-labs/django-check-seo/wiki/How-to-add-a-check%3F).
