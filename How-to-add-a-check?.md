@@ -58,11 +58,11 @@ for module in modules:
         __all__.append(basename(module)[:-3])
 ```
 
-#### Example:
+#### Example of configuration:
 ![image](https://user-images.githubusercontent.com/45763865/69044600-7a32ab80-09f5-11ea-9a44-886337969404.png)
 
 ----
 
-## Wanna see an example?
+## Wanna see a check example?
 
 Take a look at the [`check_h1.py`](https://github.com/kapt-labs/django-check-seo/blob/master/django-check-seo/checks/check_h1.py) files to understand how checks are managed.
