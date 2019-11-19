@@ -1,4 +1,4 @@
-# Medias
+# Visual metrics of progress
 
 This page contains a lot of screenshots & videos of the application, during a lot of development stages.
 
@@ -13,9 +13,9 @@ This page contains a lot of screenshots & videos of the application, during a lo
 ## Screenshots
 
 #### Old version:
-![old version](https://i.imgur.com/6qHdO82.png)
+<p align="center"><img src="https://i.imgur.com/6qHdO82.png" /></p>
 
 ----
 
 #### With css:
-![with css](https://i.imgur.com/kp4ByOb.png)
+<p align="center"><img src="https://i.imgur.com/kp4ByOb.png" /></p>
