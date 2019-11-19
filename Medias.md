@@ -1,6 +1,6 @@
 # Visual metrics of progress
 
-This page contains a lot of screenshots & videos of the application, during a lot of development stages.
+This page contains screenshots and videos showing the evolution of the application.
 
 ----
 
