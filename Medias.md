@@ -21,7 +21,7 @@ This page contains screenshots and videos showing the evolution of the applicati
 
 #### Small screen:
 
-<p align="center"><img src="https://i.imgur.com/aVYyKko.png" /></p>
+<p align="center"><img src="https://i.imgur.com/gL1VntO.png" /></p>
 
 #### Big screen:
 <p align="center"><img src="https://i.imgur.com/kp4ByOb.png" /></p>
