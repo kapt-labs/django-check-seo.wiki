@@ -45,9 +45,14 @@ This is the main function of your file, the one that will do the check and that 
 
 ----
 
-## What are the problems & warnings dict?
+## What are the problems, warnings & success?
 
-coming soon *(the code will soon change, I don't want to write something obsolete)*
+They are the results of the checks.
+
+Each check will output its result in one of the three categories. Each category will be displayed with a different color:
+
+![image](https://user-images.githubusercontent.com/45763865/69651405-5532de00-1070-11ea-8d1c-16d17d393abd.png)
+
 
 ----
 
