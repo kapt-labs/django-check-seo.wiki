@@ -1,6 +1,6 @@
 The checks system used in this django module is not something you usually see in Python projects.
 
-![image](https://user-images.githubusercontent.com/45763865/68307438-880a3780-00ab-11ea-9799-772338360d8e.png)
+![image](https://user-images.githubusercontent.com/45763865/69650339-bfe31a00-106e-11ea-8e38-6082440b088a.png)
 
 # I'm lost! Why are there so many files?
 
@@ -17,13 +17,13 @@ Each file is a check (or a group of checks on the same parameter), except `launc
 
 ## What is the file `launch_checks.py` for?
 
-Since [a03d6599](https://github.com/kapt-labs/django-check-seo/commit/a03d6599ee7bb0a1a56ba94545c33a845df2e941), its purpose is to execute `run` & `important` functions on submodules located in `django-check-seo.checks.*` and in project folder (it looks for the `/path/to/your/project/checks/` folder (if it exists), and add its modules).
+Since [a03d6599](https://github.com/kapt-labs/django-check-seo/commit/a03d6599ee7bb0a1a56ba94545c33a845df2e941), its purpose is to execute functions named `run` & `important` on submodules located in `django-check-seo.checks_list.*` and in project folder (it looks for the `/path/to/your/project/checks_list/` folder (if it exists), and add its modules).
 
 ----
 
 ## What is the file `__init__.py` for?
 
-It lists the files inside the `/path/to/site-package/django-check-seo/checks/` folder, then it adds the modules to the `__all__` var (it's the var that makes modules available in the `from . import *` in `launch_checks.py`)
+It lists the files inside the `/path/to/site-package/django-check-seo/checks_file/` folder, then it adds the modules to the `__all__` var (it's the var that makes modules available in the `from . import *` in `launch_checks.py`)
 
 ----
 
