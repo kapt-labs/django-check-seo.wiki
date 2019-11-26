@@ -1,4 +1,4 @@
-# Visual metrics of progress
+# Screenshots & videos
 
 This page contains screenshots and videos showing the evolution of the application.
 
