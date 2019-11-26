@@ -36,10 +36,10 @@ for module in modules:
 ```
 
 #### Example of configuration:
-![image](https://user-images.githubusercontent.com/45763865/69044600-7a32ab80-09f5-11ea-9a44-886337969404.png)
+![image](https://user-images.githubusercontent.com/45763865/69650861-84951b00-106f-11ea-8da2-5d6b78b4edac.png)
 
 ----
 
 ## Wanna see a check example?
 
-Take a look at the [`check_h1.py`](https://github.com/kapt-labs/django-check-seo/blob/master/django-check-seo/checks/check_h1.py) files to understand how checks are managed.
+Take a look at the [`check_h1.py`](https://github.com/kapt-labs/django-check-seo/blob/master/django-check-seo/checks_list/check_h1.py) files to understand how checks are managed.
