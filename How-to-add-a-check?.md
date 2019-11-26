@@ -4,12 +4,13 @@ Each of our checks is a file located in the `/path/to/your/site-packages/django-
 
 ## Custom checks
 
-The `launch_checks.py` file tries to import the `checks` folder located in your django project.
+The `launch_checks.py` file tries to import the `checks_list` folder located in your django project (same level than `manage.py`).
 
 If it does not exist, nothing happens.
 
 If it exists, it will execute the `important` & `run` functions in each of the modules that start with `checks.`.
-To properly reference the modules, you will need to create a `__init__.py` file in your folder (otherwise there will be `checks` in `sys.modules`, and not `checks.yourmodule`).
+
+**To properly reference the modules, you will need to create a `__init__.py` file in your folder (otherwise there will be `checks` in `sys.modules`, and not `checks.yourmodule`).**
 
 #### `__init__.py`
 ```python
