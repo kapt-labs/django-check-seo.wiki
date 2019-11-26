@@ -7,7 +7,7 @@ This page contains screenshots and videos showing the evolution of the applicati
 ## Screenshots
 
 #### Old version:
-<p align="center"><img src="https://i.imgur.com/6qHdO82.png" /></p>
+<p style="box-shadow: 0 0 3px 5px black" align="center"><img src="https://i.imgur.com/6qHdO82.png" /></p>
 
 ----
 
@@ -28,4 +28,5 @@ This page contains screenshots and videos showing the evolution of the applicati
 ### #2 [Created first check!](https://i.imgur.com/zIXRNLD.mp4)
 ### #3 [Added meta keywords presence test](https://i.imgur.com/lGE04rb.mp4)
 ### #4 [Added a lot of checks](https://i.imgur.com/hIQz7TD.mp4)
-### #5 [Added css](https://i.imgur.com/mukINqq.mp4) <sub>*<- current version*</sub>
+### #5 [Added css](https://i.imgur.com/mukINqq.mp4)
+### #6 [Implement success & customized titles](https://i.imgur.com/lfEMleo.mp4)
