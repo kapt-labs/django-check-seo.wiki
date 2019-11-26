@@ -1,6 +1,7 @@
 What do you need to do in order to add the `django-check-seo` shortcut inside your DjangoCMS bar ?
 
-![image](https://user-images.githubusercontent.com/45763865/68676745-f1ca8b80-055a-11ea-9d14-454c3ef36011.png)
+![image](https://user-images.githubusercontent.com/45763865/69652161-81029380-1071-11ea-8c69-a75f93960fd2.png)
+
 
 Add the content of this file directly inside your `django_project_name/` folder (same level as `static/`, `templates/`, `settings.py`, `urls.py`...) :
 
