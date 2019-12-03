@@ -20,7 +20,7 @@ Coming soon.
 Coming soon.
 
 
-### No keyword in meta description
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) No keyword in meta description
 
 Coming soon.
 
@@ -30,7 +30,7 @@ Coming soon.
 Coming soon.
 
 
-### Too much meta description tags
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) Too much meta description tags
 
 Coming soon.
 
@@ -83,7 +83,7 @@ Coming soon.
 ----
 ## `check_h2.py`
 
-### No h2 tag
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) No h2 tag
 
 Coming soon.
 
@@ -93,7 +93,7 @@ Coming soon.
 Coming soon.
 
 
-### No keyword in h2
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) No keyword in h2
 
 Coming soon.
 
@@ -149,7 +149,7 @@ Coming soon.
 ----
 ## `check_links.py`
 
-### Not enough internal links
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) Not enough internal links
 
 Coming soon.
 
@@ -159,7 +159,7 @@ Coming soon.
 Coming soon.
 
 
-### Not enough external links
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) Not enough external links
 
 Coming soon.
 
@@ -208,7 +208,7 @@ Coming soon.
 Coming soon.
 
 
-### Title tag is too long
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) Title tag is too long
 
 Coming soon.
 
@@ -237,7 +237,7 @@ Coming soon.
 Coming soon.
 
 
-### URL is too long
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) URL is too long
 
 Coming soon.
 
@@ -256,7 +256,7 @@ Coming soon.
 Coming soon.
 
 
-### Content length is right
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) Content is too short
 
 Coming soon.
 
