@@ -1,0 +1,18 @@
+### Too many levels in path
+
+Coming soon.
+
+
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Right amount of level in path
+
+Coming soon.
+
+
+### ![image](https://user-images.githubusercontent.com/45763865/70055433-d262d380-15d9-11ea-8b07-5f59ec260f15.png) URL is too long
+
+Coming soon.
+
+
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) URL length is great
+
+Coming soon.
