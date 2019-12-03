@@ -5,7 +5,7 @@
 #### Content
 
 ### [🤔 Description of the checks](https://github.com/kapt-labs/django-check-seo/wiki/Description-of-the-checks)
-*If you want to know the reasons why we chose the checks.*
+*If you want to know the reasons why we chose these checks in particular.*
 
 ----
 
