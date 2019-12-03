@@ -15,7 +15,7 @@ Coming soon.
 Coming soon.
 
 
-### Meta description length is correct
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Meta description length is correct
 
 Coming soon.
 
@@ -25,7 +25,7 @@ Coming soon.
 Coming soon.
 
 
-### Keywords were found in description
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Keywords were found in description
 
 Coming soon.
 
@@ -35,7 +35,7 @@ Coming soon.
 Coming soon.
 
 
-### Only one meta description tag
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Only one meta description tag
 
 Coming soon.
 
@@ -45,7 +45,7 @@ Coming soon.
 Coming soon.
 
 
-### Meta description is present
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Meta description is present
 
 Coming soon.
 
@@ -59,7 +59,7 @@ Coming soon.
 Coming soon.
 
 
-### H1 tag found
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) H1 tag found
 
 Coming soon.
 
@@ -74,7 +74,7 @@ Coming soon.
 Coming soon.
 
 
-### Keyword found in h1
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Keyword found in h1
 
 Coming soon.
 
@@ -88,7 +88,7 @@ Coming soon.
 Coming soon.
 
 
-### H2 tags were found
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) H2 tags were found
 
 Coming soon.
 
@@ -98,7 +98,7 @@ Coming soon.
 Coming soon.
 
 
-### Keyword found in h2
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Keyword found in h2
 
 Coming soon.
 
@@ -112,7 +112,7 @@ Coming soon.
 Coming soon.
 
 
-### Img have alt tag
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Img have alt tag
 
 Coming soon.
 
@@ -121,12 +121,12 @@ Coming soon.
 ----
 ## `check_keywords.py`
 
-### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) No keyword in URL
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) No keyword in meta keywords field
 
 Coming soon.
 
 
-### Keywords found in URL
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Keywords found in meta keywords field
 
 Coming soon.
 
@@ -140,7 +140,7 @@ Coming soon.
 Coming soon.
 
 
-### Keywords found in URL
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Keywords found in URL
 
 Coming soon.
 
@@ -154,7 +154,7 @@ Coming soon.
 Coming soon.
 
 
-### Internal links were found
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Internal links were found
 
 Coming soon.
 
@@ -164,7 +164,7 @@ Coming soon.
 Coming soon.
 
 
-### External links were found
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) External links were found
 
 Coming soon.
 
@@ -174,7 +174,7 @@ Coming soon.
 Coming soon.
 
 
-### No broken internal link found
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) No broken internal link found
 
 Coming soon.
 
@@ -188,7 +188,7 @@ Coming soon.
 Coming soon.
 
 
-### Found title tag
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Found title tag
 
 Coming soon.
 
@@ -203,7 +203,7 @@ Coming soon.
 Coming soon.
 
 
-### Title tag have a good length
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Title tag have a good length
 
 Coming soon.
 
@@ -218,7 +218,7 @@ Coming soon.
 Coming soon.
 
 
-### Keywords found in title
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Keywords found in title
 
 Coming soon.
 
@@ -232,7 +232,7 @@ Coming soon.
 Coming soon.
 
 
-### Right amount of level in path
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) Right amount of level in path
 
 Coming soon.
 
@@ -242,7 +242,7 @@ Coming soon.
 Coming soon.
 
 
-### URL length is great
+### ![image](https://user-images.githubusercontent.com/45763865/70055708-66cd3600-15da-11ea-9ffe-c2a759f75070.png) URL length is great
 
 Coming soon.
 
