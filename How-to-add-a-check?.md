@@ -40,6 +40,6 @@ for module in modules:
 
 ----
 
-## Wanna see a check example?
+## Wanna see some custom checks examples?
 
-Take a look at the [`check_h1.py`](https://github.com/kapt-labs/django-check-seo/blob/master/django-check-seo/checks_list/check_h1.py) files to understand how checks are managed.
+Take a look at the [`Custom Checks`](https://github.com/kapt-labs/django-check-seo/wiki/Custom-Checks) page, or follow this [direct link to a working gist](https://gist.github.com/corentinbettiol/9e751abbd649e2b8f7d719bb0596333c).
