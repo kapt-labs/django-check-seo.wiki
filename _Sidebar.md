@@ -7,6 +7,9 @@
 ### [🤔 Description of the checks](https://github.com/kapt-labs/django-check-seo/wiki/Description-of-the-checks)
 *If you want to know the reasons why we chose these checks in particular.*
 
+### [📋 Custom checks list](https://github.com/kapt-labs/django-check-seo/wiki/Custom-Checks)
+*Checks that are not included inside the project*
+
 ----
 
 #### Code
@@ -17,4 +20,4 @@
 
 ### [📊 What are the available data?](https://github.com/kapt-labs/django-check-seo/wiki/What-are-the-available-data%3F)
 
-#### [🔑 Informations about keywords](https://github.com/kapt-labs/django-check-seo/wiki/Informations-about-keywords)
+#### [🔑 Information about keywords](https://github.com/kapt-labs/django-check-seo/wiki/Informations-about-keywords)
