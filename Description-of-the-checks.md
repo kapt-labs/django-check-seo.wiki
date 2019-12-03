@@ -5,12 +5,12 @@ Here is a list of all checks, with a detailed description and the reason for the
 ----
 ## `check_description.py`
 
-### Meta description is too short
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) Meta description is too short
 
 Coming soon.
 
 
-### Meta description is too long
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) Meta description is too long
 
 Coming soon.
 
@@ -40,7 +40,7 @@ Coming soon.
 Coming soon.
 
 
-### No meta description
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) No meta description
 
 Coming soon.
 
@@ -54,17 +54,22 @@ Coming soon.
 ----
 ## `check_h1.py`
 
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) Too much h1 tags.
+
+Coming soon.
+
+
 ### H1 tag found
 
 Coming soon.
 
 
-### No h1 tag
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) No h1 tag
 
 Coming soon.
 
 
-### No keyword in h1
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) No keyword in h1
 
 Coming soon.
 
@@ -102,7 +107,7 @@ Coming soon.
 ----
 ## `check_images.py`
 
-### Img lack alt tag
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) Img lack alt tag
 
 Coming soon.
 
@@ -116,7 +121,7 @@ Coming soon.
 ----
 ## `check_keywords.py`
 
-### No keyword in URL
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) No keyword in URL
 
 Coming soon.
 
@@ -130,12 +135,12 @@ Coming soon.
 ----
 ## `check_keyword_url.py`
 
-### No keywords in meta keywords field
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) No keywords in URL
 
 Coming soon.
 
 
-### Keywords found in meta keywords field
+### Keywords found in URL
 
 Coming soon.
 
@@ -164,6 +169,16 @@ Coming soon.
 Coming soon.
 
 
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) Found broken internal links
+
+Coming soon.
+
+
+### No broken internal link found
+
+Coming soon.
+
+
 
 ----
 ## `check_title.py`
@@ -183,7 +198,7 @@ Coming soon.
 Coming soon.
 
 
-### Title tag is too short
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) Title tag is too short
 
 Coming soon.
 
@@ -198,7 +213,7 @@ Coming soon.
 Coming soon.
 
 
-### Title do not contain any keyword
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) Title do not contain any keyword
 
 Coming soon.
 
@@ -236,7 +251,12 @@ Coming soon.
 ----
 ## `content_words_number.py`
 
-### Content is too short
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) Content is too short
+
+Coming soon.
+
+
+### Content length is right
 
 Coming soon.
 
@@ -250,7 +270,7 @@ Coming soon.
 ----
 ## `keyword_present_first_paragraph.py`
 
-### No keyword in first paragraph
+### ![image](https://user-images.githubusercontent.com/45763865/70054657-41d7c380-15d8-11ea-861e-8b1f95e83948.png) No keyword in first paragraph
 
 Coming soon.
 
