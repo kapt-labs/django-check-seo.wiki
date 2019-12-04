@@ -12,7 +12,7 @@ If it exists, it will execute the `important` & `run` functions in each of the m
 
 **To properly reference the modules, you will need to create a `__init__.py` file in your folder (otherwise there will be `checks` in `sys.modules`, and not `checks.yourmodule`).**
 
-#### `__init__.py`
+#### `__init__.py` *([raw file](https://gist.githubusercontent.com/corentinbettiol/9e751abbd649e2b8f7d719bb0596333c/raw/ebad2470cd0bd6a506ad3761709bcac978a15259/__init__.py))*
 ```python
 # Standard Library
 import glob
