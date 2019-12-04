@@ -44,7 +44,7 @@ for module in modules:
 
 Each problem/warning/success is in fact a `CustomList` object:
 
-![image](https://user-images.githubusercontent.com/45763865/70151113-6a7cbd80-16ab-11ea-821b-1ef1ad834318.png)
+![image](https://user-images.githubusercontent.com/45763865/70154038-2213ce80-16b0-11ea-8664-d64c29f72c2b.png)
 
 ### Description:
 
