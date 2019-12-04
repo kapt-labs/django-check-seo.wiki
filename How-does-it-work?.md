@@ -41,7 +41,7 @@ Since `check_keywords` populates the `site.keywords` var, it need to be executed
 
 #### `run()`
 
-This is the main function of your file, the one that will do the check and that will populate the `site.warnings` and/or `site.problems` lists.
+This is the main function of your file, the one that will do the check and that will populate the `site.warnings` and/or `site.problems` and/or `site.success` lists.
 
 ----
 
