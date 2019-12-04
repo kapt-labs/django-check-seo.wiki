@@ -40,6 +40,34 @@ for module in modules:
 
 ----
 
+## How to add a problem/warning/success?
+
+Each problem/warning/success is in fact a `CustomList` object:
+
+![image](https://user-images.githubusercontent.com/45763865/70151113-6a7cbd80-16ab-11ea-821b-1ef1ad834318.png)
+
+### Description:
+
+| Name | Description |
+| --- | --- |
+| name |  |
+| settings |  |
+| found |  |
+| searched_in |  |
+| description |  |
+
+### Example:
+
+This code:
+
+![image](https://user-images.githubusercontent.com/45763865/70151660-276f1a00-16ac-11ea-9093-9e0a9f0224db.png)
+
+... will create this success:
+
+![image](https://user-images.githubusercontent.com/45763865/70151213-8c764000-16ab-11ea-958f-2982184ca32b.png)
+
+----
+
 ## Wanna see some custom checks examples?
 
 Take a look at the [`Custom Checks`](https://github.com/kapt-labs/django-check-seo/wiki/Custom-Checks) page, or follow this [direct link to a working gist](https://gist.github.com/corentinbettiol/9e751abbd649e2b8f7d719bb0596333c).
