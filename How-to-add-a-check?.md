@@ -50,11 +50,11 @@ Each problem/warning/success is in fact a `CustomList` object:
 
 | Name | Description |
 | --- | --- |
-| name |  |
-| settings |  |
-| found |  |
-| searched_in |  |
-| description |  |
+| name | Name of the check (`str`) |
+| settings | Settings of the check (`short str`) |
+| found | What was found during the check (`short str`) |
+| searched_in | The studied data (`list` - **warning: a string is a list of [chars](https://user-images.githubusercontent.com/45763865/70152020-bb40e600-16ac-11ea-91dd-15413d224951.png)!**) |
+| description | Description of the check (`long str`) |
 
 ### Example:
 
