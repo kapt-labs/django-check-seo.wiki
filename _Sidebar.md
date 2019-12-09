@@ -10,6 +10,8 @@
 ### [📋 Custom checks list](https://github.com/kapt-labs/django-check-seo/wiki/Custom-Checks)
 *Checks that are not included inside the project*
 
+### [🎥 Screenshots & videos](https://github.com/kapt-labs/django-check-seo/wiki/Medias)
+
 ----
 
 #### Code
