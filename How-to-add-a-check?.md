@@ -42,11 +42,22 @@ for module in modules:
 
 ## How to add a problem/warning/success?
 
-Each problem/warning/success is in fact a `CustomList` object:
+Each problem/warning/success is in fact a `CustomList` object.
+
+### Importing
+
+Since `django-check-seo` uses dashes in its name, just importing a submodule using `from django-check-seo.checks import custom_list` won't work.  
+Use `importlib` instead:
+```python
+import importlib
+custom_list = importlib.import_module("django-check-seo.checks.custom_list")
+```
+
+
+### Description:
 
 ![image](https://user-images.githubusercontent.com/45763865/70154038-2213ce80-16b0-11ea-8664-d64c29f72c2b.png)
 
-### Description:
 
 | Name | Description |
 | --- | --- |
