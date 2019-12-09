@@ -1,4 +1,4 @@
-Each of our checks is a file located in the `/path/to/your/site-packages/django-check-seo/checks/` folder (see [wiki - How does it work?](https://github.com/kapt-labs/django-check-seo/wiki/How-does-it-work%3F)), and need to follow some guidelines:
+Each of our checks is a file located in the `/path/to/your/site-packages/django-check-seo/checks_list/` folder (see [wiki - How does it work?](https://github.com/kapt-labs/django-check-seo/wiki/How-does-it-work%3F)), and need to follow some guidelines:
 
 ----
 
