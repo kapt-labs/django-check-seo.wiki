@@ -12,6 +12,6 @@ This object is created right after downloading the content of the page and conta
 | `content_text` | `str` that contain all the textual content of the `content` var. Used in the html page to present the parsed content: [img](https://user-images.githubusercontent.com/45763865/68316406-b4c54b80-00b9-11ea-98ac-7440f764eed7.png). |
 | `full_url` | The full url (used to know if keywords are present in the url). |
 | `keywords` | A list populated by `check_keywords.py`, that contains the keywords of the page (found in the meta keywords tag). |
-| `problems` | list of `custom_list` that will be displayed: <br />`  "name": "name of error",`<br />`  "settings": "settings",`<br />` "found": "custom string"`,<br />`  "description": "description of the problem"` |
-| `warnings` | list of `custom_list` that will be displayed: <br />`  "name": "name of warning",`<br />`  "settings": "settings",`<br />` "found": "custom string"`,<br />`  "description": "description of the warning"` |
-| `success` | list of `custom_list` that will be displayed: <br />`  "name": "name of success",`<br />`  "settings": "settings",`<br />` "found": "custom string"`,<br />`  "description": "description of the success"` |
+| `problems` | list of `custom_list` that will be displayed: <br />`  "name": "name of error",`<br />`  "settings": "settings",`<br />` "found": "custom string"`,<br />` "searched_in": "custom list"`,<br />`  "description": "description of the problem"` |
+| `warnings` | list of `custom_list` that will be displayed: <br />`  "name": "name of warning",`<br />`  "settings": "settings",`<br />` "found": "custom string"`,<br />` "searched_in": "custom list"`,<br />`  "description": "description of the warning"` |
+| `success` | list of `custom_list` that will be displayed: <br />`  "name": "name of success",`<br />`  "settings": "settings",`<br />` "found": "custom string"`,<br />` "searched_in": "custom list"`,<br />`  "description": "description of the success"` |
