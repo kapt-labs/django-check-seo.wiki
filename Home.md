@@ -41,3 +41,5 @@ A successful check let you know that the program have checked something, but did
 If you click on a check, it will display the content it has analyzed, along with a brief description of why the check is needed.
 
 Successful checks are located below problems & warnings.
+
+<div align="center"><img src="https://up.l3m.in/files/1586347387.png" alt="schema" /></div>
