@@ -2,7 +2,7 @@ We are using [djangocms-page-meta](https://github.com/nephila/djangocms-page-met
 
 This application for django cms adds the old [`keywords`](https://djangocms-page-meta.readthedocs.io//en/latest/usage.html#generic-html) meta tag to the pages, and django-check-seo uses this tag to fill in the list of keywords used by many of its checks.
 
-You need to have a `keywords` meta tag on your page, or else here the problems & warnings that will be displayed:
+You need to have a `keywords` meta tag on your page, or else some problems & warnings will be displayed:
 
 ### Problems
 
