@@ -42,4 +42,4 @@ If you click on a check, it will display the content it has analyzed, along with
 
 Successful checks are located below problems & warnings.
 
-<div align="center"><img src="https://up.l3m.in/files/1586347387.png" alt="schema" /></div>
+<div align="center"><img src="https://user-images.githubusercontent.com/45763865/173540804-6b95e975-06d8-407b-acf4-8ebf18dbadfa.png" alt="schema" /></div>
